@@ -6,9 +6,9 @@
 
     Ejemplo:
 
-    git help commit
+    - git help commit
 
-    git help branch
+    - git help branch
 
 ## git config
 
