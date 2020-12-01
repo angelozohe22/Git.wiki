@@ -18,7 +18,7 @@ nuestra carpeta de salvado.
 *Nota: Si queremos ver los cambios y archivos que se agregaron o no de una forma más reducida, 
 podemos usar los siguientes comandos:
 
- git status -s      //Muestra estados de cambios
+- git status -s    //Muestra estados de cambios
 - git status -s -b //Muestra estados de cambios más la rama en donde estamos
 
 Ojo: Cuando creamos el repositorio local por primera vez todos los archivos que contenga el 
