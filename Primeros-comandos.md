@@ -25,7 +25,8 @@ $ git config --global user.email "cuentagit.hotmail.com"
 ```
 Entonces le estamos diciendo a git, que cada vez que alguien haga un commit en nuestro ordenador lo va hacer con el nombre angelozohe22 y el correo cuentagit.hotmail.com
 
-### Nota: Para poder ver las configuraciones realizadas usamos el siguiente commando
+### Nota
+Para poder ver las configuraciones realizadas usamos el siguiente commando
 
 ```
 $ git config --global -e //con modo de escritura, para salir del modo escritura escribimos :q
