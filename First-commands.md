@@ -21,9 +21,9 @@ _Uso_: Identificacion de usuario
     * git config --global [user.name](http://user.name/) "angelozohe22" //Indicamos aqui nuestro nombre de usuario
     * git config --global user.email ["cuentagit@hotmail.com](mailto:%22cuentagit@hotmail.com)" //Indicamos aquí nuestro email de usuario
 
-Entonces le estamos diciendo a git, que cada vez que alguien haga un commit en esta maquina lo va hacer con el nombre angelozohe22 y el correo [luis_angelo21@hotmail.com](mailto:luis_angelo21@hotmail.com)
+Entonces le estamos diciendo a git, que cada vez que alguien haga un commit en esta maquina lo va hacer con el nombre angelozohe22 y el correo [cuentagit@hotmail.com](mailto:cuentagit@hotmail.com)
 
-*Nota: Para poder ver las configuraciones realizadas usamos el siguiente commando:
+*Nota: Para poder ver las configuraciones realizadas usamos el siguiente comando:
 
-- git config --global -e //con modo de escritura, para salir de ahi escribimos :q
+- git config --global -e //con modo de escritura, para salir escribimos :q
 - git config --global -l //sin modo de escritura
