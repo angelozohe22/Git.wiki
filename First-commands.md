@@ -12,9 +12,9 @@
 
 ## git config
 
-Definición: Nos permite hacer algunas configuraciones y definir parámetros en git
+**Definición**: Nos permite hacer algunas configuraciones y definir parámetros en git
 
-Uso: Identificacion de usuario
+_Uso_: Identificacion de usuario
 
 - Para poder identificarnos con git, debemos usar el sgt comando: git config
 
